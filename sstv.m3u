@@ -105,6 +105,10 @@ https://streams2.sofast.tv/vglive-sk-231198/index.m3u8
 https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" group-title="SPORTS | Portugal",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1,PT: BENFICA TV FHD
+http://server.sibfungold.info:8080/pacha-man1/e0VaVPskUa/286
+#EXTINF:-1,PT: Benfica TV FullHD
+http://server.sibfungold.info:8080/pacha-man1/e0VaVPskUa/49967
 
 # === BRAZIL ===
 #EXTINF:-1 tvg-name="Canal Gov" tvg-id="CanalGov.br" tvg-country="BR" group-title="Brazil",Canal Gov
