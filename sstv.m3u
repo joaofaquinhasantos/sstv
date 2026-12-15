@@ -111,6 +111,9 @@ http://server.sibfungold.info:8080/pacha-man1/e0VaVPskUa/286
 http://server.sibfungold.info:8080/pacha-man1/e0VaVPskUa/49967
 
 # === BRAZIL ===
+#EXTINF:-1 tvg-name="Band" tvg-id="Band.br" tvg-country="BR" group-title="Brazil",Band
+https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Canal Gov" tvg-id="CanalGov.br" tvg-country="BR" group-title="Brazil",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 
