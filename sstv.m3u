@@ -56,34 +56,29 @@ https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 # === PORTUGAL ===
 #EXTINF:-1 tvg-name="RTP1" tvg-id="RTP1.pt" tvg-country="PT" group-title="Portugal",RTP1
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtp1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="RTP2" tvg-id="RTP2.pt" tvg-country="PT" group-title="Portugal",RTP2
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtp2
-https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://streaming-live.rtp.pt/liverepeater/smil:rtp2HD.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="RTP Notícias" tvg-id="RTPNoticias.pt" tvg-country="PT" group-title="Portugal",RTP Notícias
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
-#EXTVLCOPT:http-origin=https://www.rtp.pt
-#EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtp3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-name="SIC" tvg-id="SIC.pt" tvg-country="PT" group-title="Portugal",SIC
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
-#EXTVLCOPT:http-origin=https://sic.pt
-#EXTVLCOPT:http-referrer=https://sic.pt/
-https://sic.live.impresa.pt/sic1080p.m3u8
 
 #EXTINF:-1 tvg-name="SIC Notícias" tvg-id="SICNoticias.pt" tvg-country="PT" group-title="Portugal",SIC Notícias
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://cdnapisec.kaltura.com/p/4526593/sp/4526593/playManifest/entryId/1_j8ztwihx/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
+
+#EXTINF:-1 tvg-name="SIC Alta Definição" tvg-id="SICAltaDefinicao.pt" tvg-country="PT" group-title="Portugal",SIC Alta Definição
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0
+#EXTVLCOPT:http-origin=https://sic.pt
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
 
 #EXTINF:-1 tvg-name="TVI" tvg-id="TVI.pt" tvg-country="PT" group-title="Portugal",TVI
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
@@ -190,33 +185,21 @@ https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/play
 #EXTINF:-1 tvg-id="ThaiPBS.th@SD" tvg-chno="3" group-title="Thailand",Thai PBS
 https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel5.th@SD" tvg-chno="5" group-title="Thailand",Channel 5 HD
-https://live-us1.thaimomo.com/live-as/ch5hd-2/playlist.m3u8
-#EXTINF:-1 tvg-id="TSports7.th@SD" tvg-chno="7" group-title="Thailand",T Sports 7
-https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8
 #EXTINF:-1 tvg-id="TPTV.th@SD" tvg-chno="10" group-title="Thailand",TPTV
 https://tv-live.tpchannel.org/live/tv.m3u8
-#EXTINF:-1 tvg-id="TNN16.th@SD" tvg-chno="16" group-title="Thailand",TNN16
-https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
 #EXTINF:-1 tvg-id="NationTV.th@SD" tvg-chno="22" group-title="Thailand",Nation TV
-https://live-us1.thaimomo.com/live-as/chNation-3/playlist.m3u8
+https://nationtv-1jdcjo.cdn.byteark.com/fleetstream/nationtvlive/index.m3u8
 #EXTINF:-1 tvg-id="WorkpointTV.th@SD" tvg-chno="23" group-title="Thailand",Workpoint TV
 https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
-#EXTINF:-1 tvg-id="True4U.th@SD" tvg-chno="24" group-title="Thailand",True4U
-https://live-us1.thaimomo.com/live-as/chTrue4u-2/playlist.m3u8
-#EXTINF:-1 tvg-id="GMM25.th@SD" tvg-chno="25" group-title="Thailand",GMM25
-https://live-us1.thaimomo.com/live-as/chgmmchannel-3/playlist.m3u8
 #EXTINF:-1 tvg-id="MONO29.th@SD" tvg-chno="29" group-title="Thailand",MONOMAX SPORTS TV 29
-https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
+https://lb1-live-mv.v2h-cdn.com/hls/ffbc/ffolvgdhk/ffolvgdhk.m3u8
 #EXTINF:-1 tvg-id="MCOTHD.th@HD" tvg-chno="30" group-title="Thailand",9 MCOT HD
-https://live-us1.thaimomo.com/live-as/chmcothd-3/playlist.m3u8
-#EXTINF:-1 tvg-id="One31.th@SD" tvg-chno="31" group-title="Thailand",One31
-https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ThairathTV.th@SD" tvg-chno="32" group-title="Thailand",Thairath TV
-https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8
-#EXTINF:-1 tvg-id="3HD.th@SD" tvg-chno="33" group-title="Thailand",3HD
-https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
+https://lb1-live-mv.v2h-cdn.com/hls/ffaf/thairath/thairath.m3u8
 #EXTINF:-1 tvg-id="AmarinTV.th@SD" tvg-chno="34" group-title="Thailand",Amarin TV 34
-https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8
+https://lb1-live-mv.v2h-cdn.com/hls/ffad/vibomi/vibomi.m3u8
 
 
 #EXTINF:-1 tvg-id="CoolChannel.th@SD" tvg-country="TH" group-title="Thailand",Cool Channel
