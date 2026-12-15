@@ -59,9 +59,6 @@ https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-name="RTP2" tvg-id="RTP2.pt" tvg-country="PT" group-title="Portugal",RTP2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
-https://streaming-live.rtp.pt/liverepeater/smil:rtp2HD.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="RTP Notícias" tvg-id="RTPNoticias.pt" tvg-country="PT" group-title="Portugal",RTP Notícias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
@@ -188,18 +185,10 @@ https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
 https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8
 #EXTINF:-1 tvg-id="TPTV.th@SD" tvg-chno="10" group-title="Thailand",TPTV
 https://tv-live.tpchannel.org/live/tv.m3u8
-#EXTINF:-1 tvg-id="NationTV.th@SD" tvg-chno="22" group-title="Thailand",Nation TV
-https://nationtv-1jdcjo.cdn.byteark.com/fleetstream/nationtvlive/index.m3u8
 #EXTINF:-1 tvg-id="WorkpointTV.th@SD" tvg-chno="23" group-title="Thailand",Workpoint TV
 https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
-#EXTINF:-1 tvg-id="MONO29.th@SD" tvg-chno="29" group-title="Thailand",MONOMAX SPORTS TV 29
-https://lb1-live-mv.v2h-cdn.com/hls/ffbc/ffolvgdhk/ffolvgdhk.m3u8
 #EXTINF:-1 tvg-id="MCOTHD.th@HD" tvg-chno="30" group-title="Thailand",9 MCOT HD
 https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ThairathTV.th@SD" tvg-chno="32" group-title="Thailand",Thairath TV
-https://lb1-live-mv.v2h-cdn.com/hls/ffaf/thairath/thairath.m3u8
-#EXTINF:-1 tvg-id="AmarinTV.th@SD" tvg-chno="34" group-title="Thailand",Amarin TV 34
-https://lb1-live-mv.v2h-cdn.com/hls/ffad/vibomi/vibomi.m3u8
 
 
 #EXTINF:-1 tvg-id="CoolChannel.th@SD" tvg-country="TH" group-title="Thailand",Cool Channel
