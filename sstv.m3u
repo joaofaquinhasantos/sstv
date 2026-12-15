@@ -81,7 +81,7 @@ https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/ch
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
 #EXTVLCOPT:http-origin=https://tviplayer.iol.pt
 #EXTVLCOPT:http-referrer=https://tviplayer.iol.pt
-https://raw.githubusercontent.com/edumserrano/pt-iptv/main/M3U/TVI.m3u8
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8
 
 #EXTINF:-1 tvg-name="CNN Portugal" tvg-id="CNNPortugal.pt" tvg-country="PT" group-title="Portugal",CNN Portugal
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
@@ -136,7 +136,7 @@ https://raw.githubusercontent.com/edumserrano/pt-iptv/main/M3U/Vmais_TVI.m3u8
 
 #EXTINF:-1 tvg-name="TVI Internacional" tvg-id="TVIInternacional.pt" tvg-country="PT" group-title="Portugal",TVI Internacional
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
-https://raw.githubusercontent.com/edumserrano/pt-iptv/main/M3U/TVI_Internacional.m3u8
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI_Internacional.m3u8
 
 # === SPORTS | PORTUGAL ===
 #EXTINF:-1 tvg-id="Canal11.pt" group-title="SPORTS | Portugal",Canal 11 Internacional
